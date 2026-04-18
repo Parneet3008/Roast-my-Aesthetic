@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roast My Aesthetic — get diagnosed by AI</title>
+    <meta name="description" content="Upload your moodboard. Get a brutally honest aesthetic roast, a diagnosis label, a meme, and a glow-up tip. Powered by AI.">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/" class="nav-logo">
+            <span class="nav-logo-icon">✦</span>
+            ROAST/MY/AESTHETIC
+        </a>
+        <div class="nav-links">
+            <a href="/hall" class="nav-btn">Hall of Fame</a>
+            <a href="/auth" class="nav-btn" id="authNavBtn">Log In</a>
+        </div>
+    </nav>
+
+    <!-- Ticker Banner -->
+    <div class="ticker-banner">
+        <div class="ticker-track">
+            <span>ROAST ME HARDER</span>
+            <span>DIAGNOSED: COTTAGECORE BEIGE INDUSTRIAL COMPLEX</span>
+            <span>TOUCH GRASS BESTIE</span>
+            <span>AI SAID NO</span>
+            <span>GLOW UP IN PROGRESS</span>
+            <span>ROAST ME HARDER</span>
+            <span>DIAGNOSED: COTTAGECORE BEIGE INDUSTRIAL COMPLEX</span>
+            <span>TOUCH GRASS BESTIE</span>
+            <span>AI SAID NO</span>
+            <span>GLOW UP IN PROGRESS</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <span class="badge badge-green" style="position:relative;left:-20%;">NEW! AI-POWERED ROASTS</span>
+        <span class="badge badge-blue" style="position:relative;left:20%;">0% MERCY</span>
+        <h1>ROAST<br><span class="gradient-text">MY AESTHETIC</span></h1>
+        <p class="tagline">drop your moodboard. get diagnosed. receive a meme. <a href="#">touch grass.</a></p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="left-col">
+            <!-- Upload Zone -->
+            <div class="upload-zone" id="uploadZone">
+                <div class="upload-icon">⬆</div>
+                <h3>Drop Your Aesthetic</h3>
+                <p>drag, paste, or click — up to 6 images</p>
+                <input type="file" id="fileInput" accept="image/*" multiple>
+                <div class="preview-grid" id="previewGrid"></div>
+            </div>
+
+            <!-- Text Mode -->
+            <div class="text-mode" style="margin-top:20px;">
+                <label>OR DESCRIBE IT (text mode)</label>
+                <textarea id="textInput" placeholder='e.g. "dark academia, lots of brown, candles, vinyl, books I haven&#39;t read"'></textarea>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <!-- Intensity Slider -->
+            <div class="intensity-panel">
+                <div class="intensity-header">
+                    <span>INTENSITY</span>
+                    <span class="intensity-label" id="intensityLabel">STANDARD ROAST</span>
+                </div>
+                <div class="emoji-track" id="emojiTrack">
+                    <span data-level="gentle" title="Gentle">😎</span>
+                    <span data-level="standard" title="Standard" class="active">😅</span>
+                    <span data-level="brutal" title="Brutal">🔥</span>
+                    <span data-level="unhinged" title="Unhinged">💀</span>
+                    <span data-level="unhinged" title="Maximum">👹</span>
+                </div>
+                <input type="range" class="intensity-slider" id="intensitySlider" min="0" max="3" value="1" step="1">
+            </div>
+
+            <!-- Roast Button -->
+            <button class="roast-btn" id="roastBtn">
+                <span class="btn-text">⚡ ROAST ME</span>
+                <span class="spinner"></span>
+            </button>
+
+            <!-- How it works -->
+            <div class="how-it-works">
+                <h4>How It Works</h4>
+                <ol>
+                    <li>drop images or describe your vibe</li>
+                    <li>pick how brutal</li>
+                    <li>AI diagnoses your aesthetic</li>
+                    <li>download the meme, share, recover</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    <!-- Results Section (hidden initially) -->
+    <section class="results-section" id="resultsSection">
+        <div class="results-header">
+            <h2>YOUR DIAGNOSIS</h2>
+            <div class="diagnosis-badge" id="diagnosisBadge">—</div>
+            <div class="score-ring" id="scoreRing" style="--score: 0">
+                <div class="score-ring-inner" id="scoreValue">0</div>
+            </div>
+        </div>
+
+        <div class="results-grid">
+            <div class="result-card roast-card">
+                <div class="card-icon">🔥</div>
+                <h3>The Roast</h3>
+                <p id="roastText">—</p>
+            </div>
+            <div class="result-card compliment-card">
+                <div class="card-icon">💖</div>
+                <h3>The Compliment</h3>
+                <p id="complimentText">—</p>
+            </div>
+            <div class="result-card upgrade-card">
+                <div class="card-icon">🛠️</div>
+                <h3>Vibe Upgrade</h3>
+                <p id="upgradeText">—</p>
+            </div>
+            <div class="result-card meme-card">
+                <div class="card-icon">😂</div>
+                <h3>Meme Caption</h3>
+                <p id="memeText">—</p>
+            </div>
+        </div>
+
+        <div class="result-actions">
+            <button class="action-btn" id="shareBtn">📋 Copy Results</button>
+            <button class="action-btn primary" id="roastAgainBtn">🔄 Roast Again</button>
+        </div>
+    </section>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

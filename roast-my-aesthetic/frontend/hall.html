@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hall of Fame — Roast My Aesthetic</title>
+    <meta name="description" content="The worst aesthetic crimes, ranked by community.">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-logo">
+            <span class="nav-logo-icon">✦</span>
+            ROAST/MY/AESTHETIC
+        </a>
+        <div class="nav-links">
+            <a href="/hall" class="nav-btn">Hall of Fame</a>
+            <a href="/auth" class="nav-btn" id="authNavBtn">Log In</a>
+        </div>
+    </nav>
+
+    <div class="ticker-banner">
+        <div class="ticker-track">
+            <span>COMMUNITY ROASTS</span><span>VOTE THE WORST</span>
+            <span>HALL OF FAME</span><span>TOP DIAGNOSES</span>
+            <span>COMMUNITY ROASTS</span><span>VOTE THE WORST</span>
+            <span>HALL OF FAME</span><span>TOP DIAGNOSES</span>
+        </div>
+    </div>
+
+    <section class="hall-header">
+        <h1>HALL OF FAME</h1>
+        <p>the worst aesthetic crimes, ranked by community.</p>
+    </section>
+
+    <div class="hall-content" id="hallContent">
+        <div class="hall-empty" id="hallEmpty">
+            <h3>empty hall</h3>
+            <p>be the first to publish a roast.</p>
+            <a href="/" class="nav-btn" style="display:inline-block;">GET ROASTED</a>
+        </div>
+        <div id="hallList"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="/js/hall.js"></script>
+</body>
+</html>
